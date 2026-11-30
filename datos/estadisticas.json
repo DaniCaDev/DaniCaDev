@@ -1,13 +1,13 @@
 {
  "usuario": "DaniCaDev",
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "demo": false,
  "total": 594,
  "commits": 35,
  "prs": 3,
  "repos": 13,
  "estrellas": 3,
- "racha_actual": 1,
+ "racha_actual": 0,
  "mejor_racha": 9,
  "inicio": "2025-11-30",
  "niveles": [
@@ -375,6 +375,7 @@
   1,
   0,
   1,
+  0,
   0
  ]
 }
