@@ -1,6 +1,6 @@
 {
  "usuario": "DaniCaDev",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "demo": false,
  "total": 644,
  "commits": 35,
@@ -9,7 +9,7 @@
  "estrellas": 3,
  "racha_actual": 0,
  "mejor_racha": 9,
- "inicio": "2025-12-07",
+ "inicio": "2025-12-14",
  "niveles": [
   0,
   0,
@@ -62,13 +62,6 @@
   0,
   0,
   0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
   1,
   1,
   0,
@@ -379,6 +372,7 @@
   0,
   2,
   1,
+  0,
   0,
   0,
   0
